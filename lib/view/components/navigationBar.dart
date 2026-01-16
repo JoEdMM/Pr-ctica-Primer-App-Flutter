@@ -27,7 +27,7 @@ class _NavBarState extends State<NavBar> {
       destinations: [
         NavigationDestination(
           icon: Icon(Icons.home, color: Colors.white),
-          label: "Inicio",
+          label: "Inici1so",
           selectedIcon: Icon(Icons.home),
         ),
         NavigationDestination(
